@@ -1320,7 +1320,7 @@ t7.CreateWindow = function(p53, p54)
 	v40(v35("ImageLabel", {
 		Size = UDim2.new(1, 0, 1, 0),
 		BackgroundTransparency = 1,
-		Image = v98.Logo or "rbxassetid://97905030438431",
+		Image = v98.Logo or "rbxassetid://110624648175839",
 		ScaleType = Enum.ScaleType.Crop,
 		ZIndex = 4
 	}, Frame6), 9)
@@ -3402,7 +3402,7 @@ t7.CreateWindow = function(p53, p54)
 		v40(v35("ImageLabel", {
 			Size = UDim2.new(1, 0, 1, 0),
 			BackgroundTransparency = 1,
-			Image = v98.Logo or "rbxassetid://97905030438431",
+			Image = v98.Logo or "rbxassetid://110624648175839",
 			ScaleType = Enum.ScaleType.Crop,
 			ZIndex = 11
 		}, TextButton4), 14)
@@ -7879,7 +7879,7 @@ t7.CreateKeySystem = function(p225, p226)
 		Size = UDim2.new(1, -6, 1, -6),
 		Position = UDim2.fromOffset(3, 3),
 		BackgroundTransparency = 1,
-		Image = v947.Logo or "rbxassetid://97905030438431",
+		Image = v947.Logo or "rbxassetid://110624648175839",
 		ScaleType = Enum.ScaleType.Crop,
 		ZIndex = 4
 	}, Frame5), 10)
